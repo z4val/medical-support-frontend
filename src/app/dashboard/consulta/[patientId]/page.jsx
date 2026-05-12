@@ -110,8 +110,8 @@ export default function ConsultaPage({ params }) {
 
       // Parallel requests (optimized)
       const [openaiResponse, deepseekResponse] = await Promise.all([
-        fetchAIResponse("openai/gpt-oss-120b:free", prompt),
-        fetchAIResponse("nex-agi/deepseek-v3.1-nex-n1:free", prompt)
+        fetchAIResponse("openai/gpt-4o-mini", prompt),
+        fetchAIResponse("deepseek/deepseek-v4-flash", prompt)
       ]);
 
       const responses = {
