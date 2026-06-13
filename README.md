@@ -34,7 +34,11 @@ Crea un archivo `.env.local` en la raíz del proyecto (si no existe) y configura
 
 ```env
 NEXT_PUBLIC_API_URL=http://localhost:4000
+NEXT_PUBLIC_AI_MODEL=openai.gpt-oss-120b-1:0
+NEXT_PUBLIC_AI_MODEL_SECOND=deepseek.r1-1:0
 ```
+
+Los IDs de modelo deben coincidir con el proveedor activo en el backend (`AI_PROVIDER`).
 
 4. **Ejecutar el servidor de desarrollo:**
 
